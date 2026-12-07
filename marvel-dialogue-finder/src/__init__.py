@@ -1,7 +1,7 @@
 import os
 
 def main() -> None:
-    print("Hello from marvel-dialogue-finder!")
+    print("Solely for uv!")
 
 
 path = os.getcwd()
